@@ -1,6 +1,6 @@
 cask "redis-rc" do
-  version "8.12.0"
-  sha256 "c9b16167c7333160b053f9a2df39ea65828826db9620947e0cd31d4851318f3d"
+  version "8.12.1"
+  sha256 "365d3277b71eca736f6f788caac585c5938c992cc0fa2aeca5d46620d642ae91"
 
   url "https://packages.redis.io/homebrew/redis-oss-#{version}-arm64.zip"
   name "Redis Open Source - Pre-Release"
